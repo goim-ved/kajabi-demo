@@ -36,10 +36,379 @@
     
     <!-- PANEL A: SERVICES SHOWCASE (Active by Default) -->
     <div id="showcase-panel" class="viewport-panel active">
-      <!-- Section placeholders to be filled in Phase 2 -->
-      <div class="showcase-placeholder">
-        <h2>Loading Showcase Experience...</h2>
-      </div>
+      
+      <!-- HERO SECTION -->
+      <section class="showcase-hero">
+        <div class="hero-content">
+          <div class="hero-left">
+            <h1 class="hero-title">Your Kajabi Website.<br>Built for Impact.</h1>
+            <p class="hero-lead">A custom-built Kajabi website designed to elevate your brand, engage your audience and drive meaningful results.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary open-contact-trigger">Work With Me</button>
+              <button class="btn btn-secondary" id="heroDemoToggle">Explore Live Demo</button>
+            </div>
+          </div>
+          
+          <div class="hero-right">
+            <!-- Premium CSS/SVG Desktop Screen Mockup -->
+            <div class="desktop-mockup">
+              <div class="mockup-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="mockup-address">yourbrand.mykajabi.com</span>
+              </div>
+              <div class="mockup-viewport">
+                <!-- SVG Displaying a gorgeous custom dashboard design -->
+                <svg viewBox="0 0 500 320" class="mockup-svg" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Gradient background -->
+                  <defs>
+                    <linearGradient id="mockupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="hsl(36, 40%, 97%)"/>
+                      <stop offset="100%" stop-color="hsl(36, 20%, 90%)"/>
+                    </linearGradient>
+                    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="hsl(140, 24%, 25%)"/>
+                      <stop offset="100%" stop-color="hsl(140, 24%, 12%)"/>
+                    </linearGradient>
+                  </defs>
+                  
+                  <!-- Screen base -->
+                  <rect width="500" height="320" fill="url(#mockupGrad)"/>
+                  
+                  <!-- Top Banner representing hero area -->
+                  <rect x="20" y="20" width="460" height="110" rx="8" fill="url(#greenGrad)"/>
+                  
+                  <!-- Gold highlights in mockup -->
+                  <circle cx="70" cy="75" r="22" fill="hsl(38, 48%, 56%)" opacity="0.8"/>
+                  <rect x="110" y="60" width="220" height="12" rx="4" fill="white"/>
+                  <rect x="110" y="80" width="130" height="8" rx="4" fill="rgba(255, 255, 255, 0.6)"/>
+                  
+                  <!-- Three Feature Cards inside monitor screen -->
+                  <rect x="20" y="150" width="135" height="150" rx="8" fill="white" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.03))"/>
+                  <circle cx="50" cy="180" r="12" fill="hsl(140, 16%, 42%)" opacity="0.2"/>
+                  <rect x="35" y="210" width="100" height="8" rx="4" fill="hsl(140, 24%, 15%)"/>
+                  <rect x="35" y="225" width="70" height="6" rx="3" fill="hsl(0, 0%, 50%)"/>
+                  
+                  <rect x="182" y="150" width="135" height="150" rx="8" fill="white" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.03))"/>
+                  <circle cx="212" cy="180" r="12" fill="hsl(140, 16%, 42%)" opacity="0.2"/>
+                  <rect x="197" y="210" width="100" height="8" rx="4" fill="hsl(140, 24%, 15%)"/>
+                  <rect x="197" y="225" width="70" height="6" rx="3" fill="hsl(0, 0%, 50%)"/>
+                  
+                  <rect x="345" y="150" width="135" height="150" rx="8" fill="white" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.03))"/>
+                  <circle cx="375" cy="180" r="12" fill="hsl(140, 16%, 42%)" opacity="0.2"/>
+                  <rect x="360" y="210" width="100" height="8" rx="4" fill="hsl(140, 24%, 15%)"/>
+                  <rect x="360" y="225" width="70" height="6" rx="3" fill="hsl(0, 0%, 50%)"/>
+                  
+                  <!-- Kajabi Logo SVG embed inside the screen mock -->
+                  <path d="M 430 40 L 450 60 L 430 80 L 410 60 Z" fill="hsl(38, 48%, 56%)"/>
+                </svg>
+              </div>
+              <div class="mockup-stand"></div>
+              <div class="mockup-base"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OVERVIEW & KEY FEATURES -->
+      <section class="showcase-overview">
+        <div class="section-container">
+          <div class="overview-grid">
+            
+            <div class="overview-left">
+              <span class="section-meta">Services</span>
+              <h2 class="section-heading">PROJECT OVERVIEW</h2>
+              <div class="divider"></div>
+              <p class="overview-text">I will design and develop a fully custom Kajabi website aligned with your brand guidelines. The site will be built from scratch—no templates—to ensure a unique, scalable and high-converting experience.</p>
+            </div>
+            
+            <div class="overview-right">
+              <h2 class="section-heading">KEY FEATURES</h2>
+              <div class="divider"></div>
+              <ul class="features-list">
+                <li>
+                  <span class="check-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none"><path d="M20 6L9 17l-5-5" /></svg>
+                  </span>
+                  <div>
+                    <strong>Custom Design Aligned with Your Brand</strong>
+                    <p>Bespoke typography, color schemes, and aesthetic shapes that echo your elite status.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none"><path d="M20 6L9 17l-5-5" /></svg>
+                  </span>
+                  <div>
+                    <strong>Lead Capture Forms & CRM/Email Integrations</strong>
+                    <p>High-converting opt-in widgets seamlessly linking with ActiveCampaign or ConvertKit.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none"><path d="M20 6L9 17l-5-5" /></svg>
+                  </span>
+                  <div>
+                    <strong>Webinar & Event Functionality</strong>
+                    <p>Dynamic event calendar cards linked to automated registration processes and Zoom links.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none"><path d="M20 6L9 17l-5-5" /></svg>
+                  </span>
+                  <div>
+                    <strong>Mobile Optimized & SEO Best Practices</strong>
+                    <p>Incredibly responsive mobile structural grids ensuring visually breathtaking speed and indexing.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="3" fill="none"><path d="M20 6L9 17l-5-5" /></svg>
+                  </span>
+                  <div>
+                    <strong>Analytics Setup & Performance Tracking</strong>
+                    <p>Full integration of Google Analytics dashboard tracking conversion events in real time.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- MY PROCESS -->
+      <section class="showcase-process">
+        <div class="section-container">
+          <div class="center-header">
+            <span class="section-meta">How I Work</span>
+            <h2 class="section-heading">MY PROCESS</h2>
+            <div class="divider center"></div>
+          </div>
+          
+          <div class="process-timeline">
+            
+            <!-- Step 1 -->
+            <div class="process-step">
+              <div class="step-num">1</div>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/>
+                </svg>
+              </div>
+              <h3 class="step-title">DISCOVER</h3>
+              <p class="step-desc">Understand your brand, course goals, and target audience profile.</p>
+            </div>
+            
+            <!-- Step 2 -->
+            <div class="process-step">
+              <div class="step-num">2</div>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                </svg>
+              </div>
+              <h3 class="step-title">PLAN</h3>
+              <p class="step-desc">Strategize site architecture, conversion funnels, and user map journey.</p>
+            </div>
+            
+            <!-- Step 3 -->
+            <div class="process-step">
+              <div class="step-num">3</div>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+              </div>
+              <h3 class="step-title">DESIGN</h3>
+              <p class="step-desc">Create gorgeous visual mockups, bespoke vector art, and graphics.</p>
+            </div>
+            
+            <!-- Step 4 -->
+            <div class="process-step">
+              <div class="step-num">4</div>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 10h-4V6a2 2 0 00-2-2H8a2 2 0 00-2 2v8a2 2 0 002 2h4v4a2 2 0 002 2h4a2 2 0 002-2v-8a2 2 0 00-2-2z"/>
+                </svg>
+              </div>
+              <h3 class="step-title">DEVELOP</h3>
+              <p class="step-desc">Build pixel-perfect page layouts inside your custom Kajabi instance.</p>
+            </div>
+            
+            <!-- Step 5 -->
+            <div class="process-step">
+              <div class="step-num">5</div>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+              </div>
+              <h3 class="step-title">LAUNCH</h3>
+              <p class="step-desc">Test technical links, optimize page speeds, and hand off with guides.</p>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- DELIVERABLES & INTEGRATIONS -->
+      <section class="showcase-deliverables">
+        <div class="section-container">
+          <div class="deliverables-grid">
+            
+            <div class="deliverables-left">
+              <h2 class="section-heading">DELIVERABLES</h2>
+              <div class="divider"></div>
+              <ul class="deliv-list">
+                <li>
+                  <span class="bullet-dot"></span>
+                  <p><strong>A fully functional Kajabi website</strong> with custom landing layouts, course library views, and sales checkouts.</p>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <p><strong>Documentation of website architecture</strong>, mapped funnels, and actionable UX tips to secure opt-ins.</p>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <p><strong>Walkthrough recorded video + 1:1 training</strong> session ensuring smooth management transfers.</p>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <p><strong>30 Days Post-launch support</strong> to adjust copy, check integrations, and guarantee absolute launch safety.</p>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="deliverables-right">
+              <h2 class="section-heading">TOOLS & INTEGRATIONS</h2>
+              <div class="divider"></div>
+              <p class="tools-intro">Your premium site integrates seamlessly with leading platforms to automate sales and marketing operations:</p>
+              
+              <div class="tools-grid">
+                
+                <!-- Tool 1: Kajabi -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <polygon points="5,5 20,5 25,12 10,25" fill="hsl(38, 48%, 56%)"/>
+                      <text x="35" y="20" font-family="'Playfair Display', serif" font-weight="700" fill="hsl(140, 24%, 15%)" font-size="16">KAJABI</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Host Platform</span>
+                </div>
+                
+                <!-- Tool 2: ActiveCampaign -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="15" cy="15" r="8" fill="none" stroke="#004CFF" stroke-width="3"/>
+                      <circle cx="20" cy="10" r="3" fill="#004CFF"/>
+                      <text x="32" y="20" font-family="'Inter', sans-serif" font-weight="600" fill="#004CFF" font-size="11">ActiveCampaign</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Email CRM</span>
+                </div>
+                
+                <!-- Tool 3: ConvertKit -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="8" width="20" height="14" rx="2" fill="none" stroke="#E54B4B" stroke-width="2.5"/>
+                      <path d="M5 8 L15 15 L25 8" fill="none" stroke="#E54B4B" stroke-width="2"/>
+                      <text x="32" y="20" font-family="'Inter', sans-serif" font-weight="600" fill="#E54B4B" font-size="12">ConvertKit</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Automations</span>
+                </div>
+                
+                <!-- Tool 4: Calendly -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="5" width="20" height="20" rx="5" fill="none" stroke="#006BFF" stroke-width="3"/>
+                      <circle cx="15" cy="15" r="5" fill="#006BFF"/>
+                      <text x="32" y="20" font-family="'Inter', sans-serif" font-weight="600" fill="hsl(140, 24%, 15%)" font-size="12">Calendly</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Scheduling</span>
+                </div>
+                
+                <!-- Tool 5: Zoom -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="8" width="18" height="14" rx="4" fill="#2D8CFF"/>
+                      <polygon points="23,12 29,8 29,22 23,18" fill="#2D8CFF"/>
+                      <text x="36" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#2D8CFF" font-size="14">zoom</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Webinars</span>
+                </div>
+                
+                <!-- Tool 6: Google Analytics -->
+                <div class="tool-card">
+                  <div class="tool-logo">
+                    <svg viewBox="0 0 100 30" class="svg-logo" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="20" width="4" height="5" rx="1" fill="#F9AB00"/>
+                      <rect x="12" y="12" width="4" height="13" rx="1" fill="#F9AB00"/>
+                      <rect x="19" y="5" width="4" height="20" rx="1" fill="#E37400"/>
+                      <text x="29" y="20" font-family="'Inter', sans-serif" font-weight="600" fill="hsl(140, 24%, 15%)" font-size="11">Google Analytics</text>
+                    </svg>
+                  </div>
+                  <span class="tool-tag">Conversions</span>
+                </div>
+                
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- TIMELINE & REVISIONS -->
+      <section class="showcase-timeline-policy">
+        <div class="section-container">
+          <div class="time-policy-grid">
+            
+            <div class="time-policy-card">
+              <div class="tp-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+              </div>
+              <h3 class="tp-title">ESTIMATED TIMELINE</h3>
+              <p class="tp-value">4 – 6 Weeks</p>
+              <span class="tp-sub">(Depending on content size & feedback speed)</span>
+            </div>
+            
+            <div class="time-policy-card">
+              <div class="tp-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </div>
+              <h3 class="tp-title">REVISION POLICY</h3>
+              <p class="tp-value">2 Rounds of Revisions</p>
+              <span class="tp-sub">We prioritize total alignment and guarantee your complete satisfaction.</span>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- BOTTOM BANNER -->
+      <section class="showcase-banner-bar">
+        <div class="banner-box">
+          <h2 class="banner-title">Your Vision. My Expertise. Our Success.</h2>
+          <p class="banner-desc">Let's build a lasting online presence that grows your impact and scale.</p>
+          <button class="btn btn-primary open-contact-trigger">Let's Get Started</button>
+        </div>
+      </section>
+      
     </div>
     
     <!-- PANEL B: YOURBRAND LIVE DEMO (Initially Inactive) -->
