@@ -12,4 +12,4 @@
 | REQ-07 | **YourBrand Events Section**: Three event listings (Webinar, Workshop, Q&A) with date, details, and dynamic modal registration form. | SPEC Goal 2 | Pending |
 | REQ-08 | **Testimonials Slider**: Interactive testimonial carousel (Sarah J.) with sliding transitions, quote styling, and indicator dots. | SPEC Goal 3 | Pending |
 | REQ-09 | **Dynamic Forms**: Fully validated lead capture form (Home) and contact form (Contact section) with simulated API success states. | SPEC Goal 3 | Pending |
-| REQ-10** | **Visual Excellence & Typography**: Sage greens, warm gold accents, and cream beige base palette with custom Google Fonts (serif + sans-serif) and ultra-smooth CSS micro-animations. | SPEC Goal 3 & 4 | Pending |
+| REQ-10** | **Visual Excellence & Typography**: Sage greens, warm gold accents, and cream beige base palette with custom Google Fonts (serif + sans-serif) and ultra-smooth CSS micro-animations. | SPEC Goal 3 & 4 | In Progress |
