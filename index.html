@@ -14,7 +14,7 @@
   <!-- CSS Design Tokens & Styles -->
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="showcase-mode">
+<body class="demo-mode">
 
   <!-- Top Glassmorphic Switcher Control Bar -->
   <header class="switcher-bar">
@@ -23,11 +23,11 @@
         <span class="logo-accent">Kajabi</span>Design Studio
       </div>
       <div class="view-toggle" id="viewToggle">
-        <button class="toggle-btn active" data-view="showcase">Service Showcase</button>
-        <button class="toggle-btn" data-view="demo">Live Brand Demo</button>
+        <button class="toggle-btn" data-view="showcase">Service Showcase</button>
+        <button class="toggle-btn active" data-view="demo">Live Brand Demo</button>
         <span class="toggle-pill"></span>
       </div>
-      <a href="#contact" class="cta-mini" id="headerCta">Get Started</a>
+      <a href="#demo-contact" class="cta-mini" id="headerCta">Join Us</a>
     </div>
   </header>
 
@@ -35,7 +35,7 @@
   <main class="main-viewport">
     
     <!-- PANEL A: SERVICES SHOWCASE (Active by Default) -->
-    <div id="showcase-panel" class="viewport-panel active">
+    <div id="showcase-panel" class="viewport-panel">
       
       <!-- HERO SECTION -->
       <section class="showcase-hero">
@@ -413,7 +413,7 @@
     </div>
     
     <!-- PANEL B: YOURBRAND LIVE DEMO (Initially Inactive) -->
-    <div id="demo-panel" class="viewport-panel">
+    <div id="demo-panel" class="viewport-panel active">
       
       <!-- Template Nav Bar -->
       <nav class="demo-nav">
